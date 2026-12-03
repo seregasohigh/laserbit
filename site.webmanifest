@@ -1,21 +1,25 @@
 {
-  "name": "MyWebSite",
-  "short_name": "MySite",
+  "id": "./",
+  "name": "LaserBit — лазерная гравировка и резка",
+  "short_name": "LaserBit",
+  "lang": "ru",
+  "start_url": "./",
+  "scope": "./",
   "icons": [
     {
-      "src": "/web-app-manifest-192x192.png",
+      "src": "web-app-manifest-192x192.png",
       "sizes": "192x192",
       "type": "image/png",
-      "purpose": "maskable"
+      "purpose": "any"
     },
     {
-      "src": "/web-app-manifest-512x512.png",
+      "src": "web-app-manifest-512x512.png",
       "sizes": "512x512",
       "type": "image/png",
-      "purpose": "maskable"
+      "purpose": "any"
     }
   ],
-  "theme_color": "#9a5dcd",
-  "background_color": "#e1abdf",
+  "theme_color": "#121713",
+  "background_color": "#121713",
   "display": "standalone"
 }
