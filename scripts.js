@@ -177,13 +177,14 @@
   }
   function updateContact() {
     const chosen = method.value;
-    contact.type = chosen === "Email" ? "email" : (chosen === "Телефон" || chosen === "WhatsApp") ? "tel" : "text";
+    contact.type = chosen === "Email" ? "email" : (chosen === "Телефон" || chosen === "WhatsApp" || chosen === "MAX") ? "tel" : "text";
     contact.inputMode = contact.type === "tel" ? "tel" : chosen === "Email" ? "email" : "text";
     contact.autocomplete = chosen === "Email" ? "email" : contact.type === "tel" ? "tel" : "off";
     const labels = {
       "Любой": ["Телефон, Telegram или email", "+7…, @username или email", "Укажите контакт, по которому с вами можно связаться."],
       "Telegram": ["Ваш Telegram", "@username или ссылка на профиль", "Убедитесь, что вам можно написать по указанному контакту."],
       "WhatsApp": ["Номер WhatsApp", "+7…", "Укажите номер с кодом страны."],
+      "MAX": ["Номер телефона в MAX", "+7…", "Укажите номер, привязанный к MAX."],
       "Телефон": ["Номер телефона", "+7…", "Укажите номер с кодом страны."],
       "Email": ["Ваш email", "name@example.com", "На этот адрес можно ответить по вашему заказу."]
     };
